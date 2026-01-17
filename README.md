@@ -1,5 +1,5 @@
-[🔴 Live Demo](https://your-live-link-here.com)
-[📦 GitHub Repository](https://github.com/your-username/random-background-changer)
+[🔴 Live Demo](https://rustom-yadav.github.io/random-background-changer/)
+[📦 GitHub Repository](https://github.com/Rustom-yadav/random-background-changer)
 
 ---
 
